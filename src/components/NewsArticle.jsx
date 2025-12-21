@@ -1,6 +1,13 @@
-const NewsArticle = ({ image, title, description, author, publishedAt }) => {
+const NewsArticle = ({
+  image,
+  title,
+  description,
+  author,
+  publishedAt,
+  url,
+}) => {
   return (
-    <article className="w-full bg-[#1f1f1f] p-3 rounded-xl mb-3.5 shadow">
+    <article className=" w-full bg-[#1f1f1f] p-3 rounded-xl mb-3.5 shadow">
       <section>
         {image && (
           <img
@@ -9,10 +16,12 @@ const NewsArticle = ({ image, title, description, author, publishedAt }) => {
             alt="Sample Article"
           />
         )}
-        <div className="text-[#e3e3e3] mb-2">
-          <p className="text-xl text-white">{title}</p>
-          <p>{description} </p>
-        </div>
+        <a href={url} target="_blank" className="no-underline">
+          <div className="text-[#e3e3e3] mb-2 hover:underline">
+            <p className="text-xl text-white">{title}</p>
+            <p>{description} </p>
+          </div>
+        </a>
       </section>
       <section className="text-[#c4c7c5] flex items-center">
         <p> {new Date(publishedAt).toLocaleDateString()} </p>
