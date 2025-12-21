@@ -105,7 +105,7 @@ function App() {
         category={category}
         onCategoryChange={onCategoryChange}
       />
-      <div className="min-w-[320px] max-w-3xl mx-auto mb-5">
+      <div className="min-w-[320px] max-w-3xl mx-auto mb-5 px-2.5">
         {error.length === 0 ? (
           <NewsFeed articles={articles} loading={loading} />
         ) : (

@@ -4,9 +4,9 @@ const NewsHeader = ({ onSearchChange, category, onCategoryChange }) => {
   };
 
   return (
-    <section className="bg-[#1f1f1f] text-white px-5 py-3 flex items-center justify-between gap-40">
+    <section className="bg-[#1f1f1f] text-white px-5 py-3 flex flex-col items-center justify-between gap-4 sm:flex-row">
       <h1 className="text-3xl">News Feed</h1>
-      <form className="bg-[#3C4043] flex items-center p-2 rounded-full w-3xs">
+      <form className="bg-[#3C4043] flex items-center p-2 rounded-lg">
         <svg
           className="fill-[#BDC1C6]"
           focusable="false"
@@ -27,7 +27,7 @@ const NewsHeader = ({ onSearchChange, category, onCategoryChange }) => {
       <select
         value={category}
         onChange={onCategoryChange}
-        className="bg-[#3C4043] text-white p-2 rounded-md w-3xs"
+        className="bg-[#3C4043] text-white p-2 rounded-lg w-[216px]"
       >
         <option value="general">General</option>
         <option value="business">Business</option>
